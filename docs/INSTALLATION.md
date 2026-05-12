@@ -252,3 +252,21 @@ pnpm dev
 ```text
 http://localhost:5173
 ```
+
+## 9. Χρήστες
+
+Η εφαρμογή δημιουργεί αυτόματα δύο προεπιλεγμένους χρήστες κατά την πρώτη εκκίνηση:
+
+### Cashier
+
+- **Username:** `cashier`
+- **Password:** `password`
+- **Role:** CASHIER
+
+### Admin
+
+- **Username:** `admin`
+- **Password:** `password`
+- **Role:** ADMIN
+
+> **Σημείωση:** Τα αρχεια .sql βρίσκονται στο resources/migrations δεν μπορουν να σταλθουν ως 1 αρχείο sql. Με το που τρέξετε την εφαρμογή θα δημιουργηθούν οι πίνακες αυτόματα.
