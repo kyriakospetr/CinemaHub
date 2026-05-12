@@ -1,0 +1,26 @@
+# ===== BACKEND =====
+backend/.gradle/
+backend/build/
+backend/out/
+backend/.idea/
+backend/*.iml
+backend/HELP.md
+
+# ===== FRONTEND =====
+frontend/node_modules/
+frontend/dist/
+
+# ===== DOCS =====
+docs/screenshots
+
+# ===== ENV =====
+.env
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
